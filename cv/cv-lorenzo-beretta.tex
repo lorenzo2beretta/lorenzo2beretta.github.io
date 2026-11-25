@@ -102,7 +102,7 @@
 %%% ------------------------------------------------------------
 
 \NewPart{Research Interests}
-Theory of algorithms, high-dimensional geometry, high-dimensional probability, sublinear algorithms, optimal transport.
+Theory of algorithms, AI safety, high-dimensional geometry, high-dimensional probability, sublinear algorithms, optimal transport. 
 
 \NewPart{Education}
 \begin{itemize}[leftmargin=0.5em,itemsep=0.3em]
@@ -129,11 +129,21 @@ Over five years, I completed two extra years of coursework, earning the equivale
 \end{itemize}
 
 
+\NewPart{AI Safety Related Projects}
+\begin{itemize}[leftmargin=0.5em,itemsep=0.3em]
+\EducationEntry{Data Attribution Sketching (work in progress)}{with Sam Gunn and Noah Golowich}{}{We design an algorithm for efficient data attribution in LLMs. Down-weighting fine-tuning datapoints and viewing the output of the LLM as a function of the down-weights, this function is well-approximated by a low-rank, low-degree polynomial, which we learn efficiently using sketching techniques.}
+\EducationEntry{Sketched Lanczos Uncertainty Score}{with Marco Miani and Søren Hauberg, published at NeurIPS 2024 (C8)}{}{We design a low-memory uncertainty score for neural networks by combining the Lanczos algorithm with sketching to compress the Fisher information matrix into a compact summary. The resulting score has memory footprint sublinear in the number of parameters and achieves state-of-the-art out-of-distribution detection.}
+\end{itemize}
+
+
 \NewPart{Publications}
 In theoretical computer science, authors are sorted alphabetically. All publications on this list follow this convention apart for C8, where the starred authors share first authorship as is customary in machine learning.
 
 \subsection*{Preprints}
 \begin{itemize}[leftmargin=0.5em,itemsep=0.3em]
+\item \textbf{Optimal Injectivity of the SparseStack}\\
+Lorenzo Beretta, Simone Bombari, Margalit Glasgow, Raphael Arkady Meyer, Kijun Shin, David P. Woodruff \\
+\url{https://arxiv.org/abs/2611.12867}
 \item \textbf{A Tight Analysis of Khatri-Rao Oblivious Subspace Embeddings}\\
 Lorenzo Beretta, Cameron Musco \\
 \url{https://arxiv.org/abs/2608.28094}
@@ -208,7 +218,7 @@ International Symposium on Computational Geometry (SoCG), 2021 \hfill C1
 \begin{itemize}[leftmargin=0.5em,itemsep=0.3em]
 \EducationEntry{Conference PC}{ESA (2026)}{}{}
 
-\EducationEntry{Conference Review}{ESA (2022, 2023, 2024), FOCS (2023), ICALP (2025), ISAAC (2024), ITCS (2024), NeurIPS (2025), SODA (2026), SOSA (2024), STOC (2025), SWAT(2024)}{}{}
+\EducationEntry{Conference Review}{ESA (2022, 2023, 2024), FOCS (2023, 2026), ICALP (2025), ISAAC (2024), ITCS (2024), NeurIPS (2025), SoCG (2026), SODA (2026, 2027), SOSA (2024, 2026, 2027), STOC (2025), SWAT (2024)}{}{}
 \EducationEntry{Journal Review}{Journal of Computational Geometry (JoCG)}{}{}
 \end{itemize}
 
